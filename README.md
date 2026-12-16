@@ -1,4 +1,4 @@
-# Zuzu — waitlist site
+# Zuzu Website
 
 Single-page static site for **Zuzu** — the relationship infrastructure for
 independent artists and their fans.
